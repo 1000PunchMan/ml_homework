@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Окружение и секреты
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
