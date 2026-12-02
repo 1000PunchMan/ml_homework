@@ -49,10 +49,10 @@ def make_heatmap():
 
 
 st.subheader('Попарные распределения')
-st.pyplot(make_pairplot(), width=700)
+st.pyplot(make_pairplot(), width=900)
 
 st.subheader('Цена по категориям')
-st.pyplot(make_boxplots(), width=700)
+st.pyplot(make_boxplots(), width=900)
 
 st.subheader('Корреляция Пирсона')
 st.pyplot(make_heatmap(), width=500)
